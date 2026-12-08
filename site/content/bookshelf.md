@@ -6,8 +6,8 @@ description: "Books I have read, the ones I'm reading, and those I would like to
 
 ## Currently Reading
 
-- **The Selfish Gene** — Richard Dawkins\
-  *Le Gène égoïste*
+- **Le Hasard et la Nécessité : Essai sur la philosophie naturelle de la biologie moderne** — Jacques Monod\
+  *Chance and Necessity: An Essay on the Natural Philosophy of Modern Biology*
 - **The Hobbit, or There and Back Again** — J. R. R. Tolkien\
   *Le Hobbit*
 
@@ -31,8 +31,6 @@ description: "Books I have read, the ones I'm reading, and those I would like to
 
 ### Science
 
-- **Le Hasard et la Nécessité : Essai sur la philosophie naturelle de la biologie moderne** — Jacques Monod\
-  *Chance and Necessity: An Essay on the Natural Philosophy of Modern Biology*
 - **The Ancestor's Tale: A Pilgrimage to the Dawn of Life** — Richard Dawkins\
   *Il était une fois nos ancêtres : Une histoire de l'évolution*
 - **A Brief History of Time: From the Big Bang to Black Holes** — Stephen Hawking\
@@ -194,6 +192,8 @@ description: "Books I have read, the ones I'm reading, and those I would like to
 - **Souvenirs entomologiques : Études sur l'instinct et les mœurs des insectes, III** — Jean-Henri Fabre
 - **The Grand Design** — Stephen Hawking and Leonard Mlodinow\
   *Y a-t-il un grand architecte dans l'Univers ?*
+- **The Selfish Gene** — Richard Dawkins\
+  *Le Gène égoïste*
 
 ### Self-help
 
